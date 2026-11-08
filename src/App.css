@@ -192,6 +192,15 @@ a {
   color: white;
   background-color: #0f172a;
 }
+.response-display.is-warning {
+  display: flex;
+  flex: 1;
+  align-items: flex-end;
+  justify-content: center;
+  text-align: center;
+  color: red;
+  margin: 0.5rem 0;
+}
 .selector-list {
   width: 100%;
   display: flex;

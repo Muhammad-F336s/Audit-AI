@@ -395,7 +395,9 @@ const UI = () => {
                 </div>
               </div>
 
-              <div className="response-display">
+              <div
+                className={`response-display${allclear ? "" : " is-warning"}`}
+              >
                 <ReactMarkdown remarkPlugins={[remarkGfm]}>
                   {responseText}
                 </ReactMarkdown>{" "}
