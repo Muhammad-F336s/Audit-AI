@@ -134,9 +134,6 @@ const UI = () => {
     }
   };
   const arrayBuilder = (prompt, response) => {
-    // if (prompt) {
-    //   chat.push({ id: chat.length + 1, role: "user", content: prompt });
-    // }
     if (response) {
       chat.push({ id: chat.length + 1, role: "assistant", content: response });
     }
@@ -326,7 +323,7 @@ const UI = () => {
               <Editor
                 className="code-editor"
                 height="100%"
-                width="100%"
+                width="100vw"
                 language={selectedLanguage}
                 theme="vs-dark"
                 value={code}
