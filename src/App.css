@@ -60,7 +60,7 @@ a {
   align-items: center;
   gap: 1rem;
   width: 100%;
-  height: 185vh;
+  height: 170vh;
   padding: 1rem;
   overflow-y: auto;
 }
@@ -415,12 +415,12 @@ a {
 
 .base-section {
   position: relative;
-  display: flex;
   align-items: center;
   justify-content: space-between;
   padding: 10px;
   width: 100%;
   margin-bottom: -1.25rem;
+  margin-right: 2.25rem;
 }
 .action-btns-container {
   position: absolute;
