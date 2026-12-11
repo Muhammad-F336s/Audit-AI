@@ -83,6 +83,7 @@ a {
   margin-top: -0.75rem;
   overflow-y: auto;
   overflow-x: scroll;
+  color: white;
 }
 
 .site-footer {
