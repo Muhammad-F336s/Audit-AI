@@ -82,7 +82,7 @@ a {
   background-color: #0f172a;
   margin-top: -0.75rem;
   overflow-y: auto;
-  overflow-x: hidden;
+  overflow-x: scroll;
 }
 
 .site-footer {
