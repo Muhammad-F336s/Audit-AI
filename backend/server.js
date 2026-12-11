@@ -1,9 +1,14 @@
 // backend/server.js
+// import express from "express";
 const express = require("express");
 const cors = require("cors");
+// import cors from "cors";
+// import dotenv from "dotenv";
 const dotenv = require("dotenv");
 const Groq = require("groq-sdk");
+// import Groq from "groq-sdk";
 const process = require("node:process");
+// import process from "node:process";
 
 dotenv.config();
 
