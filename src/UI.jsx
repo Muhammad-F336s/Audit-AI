@@ -12,6 +12,8 @@ import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { MdClear } from "react-icons/md";
 
+//
+
 // import reactSyntaxHighlighter from "react-syntax-highlighter";
 import "./App.css";
 const chat = [];
